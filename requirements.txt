@@ -1,0 +1,20 @@
+#
+# SPDX-FileCopyrightText: Copyright 2026 Fujitsu Limited
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# CPU-only PyTorch wheels (no CUDA dependencies).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Build
+torch==2.11.0
+setuptools
+wheel
+patchelf
+
+# Benchmarks
+transformers==5.3.0
+accelerate==1.13.0
+numpy
+sentencepiece

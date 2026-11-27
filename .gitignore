@@ -1,0 +1,32 @@
+#
+# SPDX-FileCopyrightText: Copyright 2026 Fujitsu Limited
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+*.whl
+*.o
+
+# Shared libraries copied into the package at build time
+ginkgo_lib_build/*.so
+ginkgo_lib_build/*.so.*
+ginkgo_lib_build/LICENSE.ginkgo
+
+# External Ginkgo checkout (see ginkgo_repo/README.md)
+ginkgo_repo/*
+!ginkgo_repo/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
